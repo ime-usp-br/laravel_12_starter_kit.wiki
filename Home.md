@@ -1,5 +1,8 @@
 # Bem-vindo ao Laravel 12 USP Starter Kit!
 
+**Versão:** 0.1
+**Data:** 2025-04-10
+
 ## Visão Geral
 
 O **Laravel 12 USP Starter Kit** é um projeto base (template) robusto e moderno, construído sobre o **Laravel 12**, projetado para acelerar o desenvolvimento de aplicações web na Universidade de São Paulo (USP).
