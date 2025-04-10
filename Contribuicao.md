@@ -1,5 +1,8 @@
 # Guia de Contribuição
 
+**Versão:** 0.1
+**Data:** 2025-04-10
+
 Agradecemos seu interesse em contribuir para o **Laravel 12 USP Starter Kit**! Para garantir um processo de contribuição organizado e eficiente, siga estas diretrizes:
 
 1.  **Issues:**
