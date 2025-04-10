@@ -1,5 +1,8 @@
 # Testes Automatizados
 
+**Versão:** 0.1
+**Data:** 2025-04-10
+
 Testar sua aplicação é uma parte fundamental do desenvolvimento de software robusto e confiável. O **Laravel 12 USP Starter Kit** vem com uma estrutura de testes pré-configurada usando **Pest** (por padrão, que é uma camada elegante sobre PHPUnit) e inclui **Laravel Dusk** (instalado como dependência de desenvolvimento) para testes de navegador.
 
 **Obrigatoriedade:** Todo novo código (funcionalidades, correções) **DEVE** ser acompanhado por testes automatizados relevantes (Feature ou Unit). A suíte de testes **DEVE** passar antes de qualquer merge para a branch principal.
