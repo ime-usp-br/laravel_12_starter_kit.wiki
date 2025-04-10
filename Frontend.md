@@ -1,5 +1,8 @@
 # Frontend com TALL Stack & Tema USP Nativamente
 
+**Versão:** 0.1
+**Data:** 2025-04-10
+
 O **Laravel 12 USP Starter Kit** adota o **TALL Stack** para a construção do frontend, proporcionando uma experiência de desenvolvimento moderna, reativa e eficiente, centrada no PHP e Blade. Uma característica chave é a implementação do tema visual USP **sem depender dos assets CSS/JS do pacote `laravel-usp-theme`**. Todo o texto visível ao usuário **DEVE** ser traduzível usando a função `__()`.
 
 ## Stack Tecnológico
