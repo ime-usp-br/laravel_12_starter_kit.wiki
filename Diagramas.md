@@ -1,5 +1,8 @@
 # Diagramas UML (Mermaid)
 
+**Versão:** 0.1
+**Data:** 2025-04-10
+
 A compreensão visual da arquitetura e dos fluxos de um sistema é essencial. Neste projeto, **DEVE** ser utilizada a sintaxe **Mermaid** para a criação de diagramas UML diretamente nos arquivos Markdown do Wiki.
 
 **Mandatório:** A inclusão de diagramas claros, detalhados e atualizados **É OBRIGATÓRIA** para facilitar o entendimento, a manutenção, a comunicação entre a equipe e a integração de novos membros. Diagramas **DEVEM** cobrir não apenas os fluxos principais, mas também casos de erro e alternativas importantes. Todo texto visível ao usuário presente nos diagramas (ex: nomes de botões, mensagens de erro) **DEVE** refletir a natureza traduzível usando a função `__()`, como `__('Confirmar')` ou `__('auth.failed')`.
