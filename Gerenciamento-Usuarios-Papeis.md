@@ -1,5 +1,8 @@
 # Gerenciamento de Usuários, Papéis e Permissões
 
+**Versão:** 0.1
+**Data:** 2025-04-10
+
 Este starter kit utiliza o pacote [spatie/laravel-permission](https://spatie.be/docs/laravel-permission/v6/introduction) como base robusta para controlar o acesso a diferentes partes da aplicação. Ele permite definir Papéis (Roles) e Permissões granulares e associá-los aos usuários. Todo texto visível ao usuário na interface administrativa **DEVE** usar a função `__()` para tradução.
 
 ## Conceitos Fundamentais (Spatie Laravel Permission)
