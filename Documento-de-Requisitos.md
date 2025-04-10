@@ -54,11 +54,11 @@ Funcionalidades como login de usuários existentes, reset de senha, definição 
 
 ### 1.4 Referências
 
-*   Documentação interna do Laravel 12 USP Starter Kit (arquivos `.md` fornecidos como contexto).
-*   Documentação oficial do Laravel 12 (fornecida em `filtered_laravel_docs.md`).
-*   Documentação do Spatie Laravel Permission ([link externo PODERIA ser adicionado](https://spatie.be/docs/laravel-permission/v6/introduction)).
-*   Documentação do Laravel Socialite ([link externo PODERIA ser adicionado](https://laravel.com/docs/12.x/socialite)).
-*   Padrão IEEE 830 - Recommended Practice for Software Requirements Specifications (Inspiração).
+*   Documentação interna do Laravel 12 USP Starter Kit.
+*   Documentação oficial do Laravel 12.
+*   Documentação do Spatie Laravel Permission.
+*   Documentação do Laravel Socialite.
+*   Padrão IEEE 830 - Recommended Practice for Software Requirements Specifications.
 
 ### 1.5 Visão Geral do Documento
 
@@ -119,7 +119,7 @@ Este DRS está estruturado em seções que detalham os Requisitos Funcionais, Re
 *   **FR032:** A validação do registro manual (FR031) **DEVE** aplicar as seguintes regras mínimas:
     *   `name`: `required`, `string`.
     *   `email`: `required`, `string`, `email` (formato válido), `unique:users,email`.
-    *   `password`: `required`, `string`, `confirmed` (deve corresponder a `password_confirmation`), [regras padrão de senha do Laravel/Fortify ou `Password::defaults()`](#rule-confirmed), [mínimo de 8 caracteres](#rule-min).
+    *   `password`: `required`, `string`, `confirmed` (deve corresponder a `password_confirmation`), [regras padrão de senha do Laravel/Fortify ou `Password::defaults()`], [mínimo de 8 caracteres].
 *   **FR033:** Se a validação (FR031) falhar, o sistema **DEVE** redirecionar de volta para `/register`, exibindo mensagens de erro traduzíveis (`__()`) e repopulando os campos (exceto senha) com os valores antigos (`old()`).
 *   **FR034:** Se a validação (FR031) for bem-sucedida, o sistema **DEVE** criar um novo registro na tabela `users` usando `User::create()`.
 *   **FR035:** O novo registro de usuário externo (FR034) **DEVE** ter os seguintes valores:
