@@ -1,5 +1,8 @@
 # Estrutura do Projeto
 
+**Versão:** 0.1
+**Data:** 2025-04-10
+
 O **Laravel 12 USP Starter Kit** segue a estrutura de diretórios padrão do Laravel 12, projetada para ser familiar e intuitiva para desenvolvedores Laravel. Compreender essa estrutura é fundamental para localizar arquivos, adicionar novas funcionalidades e manter a organização do código.
 
 ## Visão Geral da Estrutura Raiz
