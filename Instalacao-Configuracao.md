@@ -1,5 +1,8 @@
 # Instalação e Configuração
 
+**Versão:** 0.1
+**Data:** 2025-04-10
+
 Este guia detalha os passos necessários para instalar e configurar o **Laravel 12 USP Starter Kit**, incluindo o suporte a múltiplos idiomas.
 
 ## Pré-requisitos
