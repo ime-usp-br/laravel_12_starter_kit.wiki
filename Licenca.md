@@ -1,5 +1,8 @@
 # Licença
 
+**Versão:** 0.1
+**Data:** 2025-04-10
+
 O **Laravel 12 USP Starter Kit** é um software de código aberto licenciado sob a [Licença MIT](https://opensource.org/licenses/MIT).
 
 **The MIT License (MIT)**
