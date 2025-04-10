@@ -1,5 +1,8 @@
 # Autenticação
 
+**Versão:** 0.1
+**Data:** 2025-04-10
+
 O **Laravel 12 USP Starter Kit** oferece um sistema de autenticação híbrido, projetado para atender tanto aos membros da comunidade USP quanto a usuários externos, priorizando a segurança, a integração com os sistemas corporativos da Universidade e o suporte a múltiplos idiomas.
 
 ## Abordagem Híbrida
