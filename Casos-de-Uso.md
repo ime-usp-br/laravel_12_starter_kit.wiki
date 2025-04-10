@@ -1,5 +1,8 @@
 # Casos de Uso Principais
 
+**Versão:** 0.1
+**Data:** 2025-04-10
+
 Compreender os fluxos de interação do usuário com o sistema é fundamental para um desenvolvimento eficaz. A documentação de casos de uso, especialmente com diagramas de sequência e atividade, ajuda a visualizar e validar esses fluxos.
 
 **Importância:** Antes de iniciar o desenvolvimento de funcionalidades específicas sobre este starter kit, **DEVE-SE** mapear e detalhar exaustivamente os casos de uso relevantes para a aplicação final. Isso inclui não apenas os "caminhos felizes", mas também cenários de erro, validações e casos de borda. Os diagramas servem como um guia essencial para a implementação e testes. Todo texto visível ao usuário mencionado nos fluxos (mensagens, labels, botões) **DEVE** ser tratado como traduzível, idealmente referenciado com `__('chave.de.traducao')` ou `__('Texto Padrão')`.
